@@ -1,5 +1,3 @@
-# Timer
-
 A timer is used to measure how long an operation took.
 
 ```csharp
