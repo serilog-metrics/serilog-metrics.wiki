@@ -1,5 +1,3 @@
-# Welcome to the Serilog Metrics wiki!
-
 ## What is Serilog
 
 Like many other .NET libraries, Serilog provides basic diagnostic logging to files, the console, and so-on. It is easy to set up, has a clean API, and is portable between recent .NET platforms. See https://github.com/serilog/serilog/wiki for more information.
@@ -16,3 +14,11 @@ Install the NuGet package
 Install-Package Serilog.Metrics
 ```
 
+## Measures
+Available measures:
+
+* [[Timer|Timer]]
+* [[Counter|Counter]]
+* [[Gauge|Gauge]]
+* [[Meter|Meter]]
+* [[Health check|Healthcheck]]
