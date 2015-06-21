@@ -7,3 +7,5 @@ counter.Increment();
 counter.Increment();
 counter.Decrement();
 ```
+
+To make sure not every count is written to the log, you can also set optional a resolution. If you set this to, for example, a value of 2 then every second count will be written to the log. Calling `Write` explicitly will always write to the log.
