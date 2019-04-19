@@ -1,1 +1,1 @@
-kkk
+Creates a new health check. When the Write method is executed, the health function is run and the response is written to the logger.
